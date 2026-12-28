@@ -299,6 +299,142 @@ body{background:#f6f8fc;color:var(--ink)}
 @media(max-width:650px){.builder-language-toggle{width:100%;justify-content:flex-start}.builder-heading-actions{display:grid;grid-template-columns:1fr 1fr}.builder-language-toggle{grid-column:1/-1}}
 
 #about .content-card a{color:#315f91;font-weight:800;text-decoration:underline;text-underline-offset:3px}#about .content-card a:hover{color:#173b62}
+
+
+/* Resumate — restrained, editorial visual refresh */
+:root{
+  --ink:#202a35;
+  --muted:#687482;
+  --paper:#ffffff;
+  --bg:#f4f5f6;
+  --line:#e1e5e9;
+  --primary:#315b7d;
+  --primary2:#426f91;
+  --mint:#dce6ed;
+  --dark:#202d3a;
+  --orange:#b18a62;
+  --shadow:0 12px 34px rgba(27,39,51,.07);
+}
+body{background:var(--bg);color:var(--ink)}
+.topbar{height:72px;background:rgba(255,255,255,.96);border-bottom:1px solid #e4e7ea;backdrop-filter:blur(10px)}
+.brand{font-size:20px;letter-spacing:-.6px}
+.brand-mark{width:36px;height:36px;border-radius:8px;background:var(--dark);box-shadow:none;font-size:19px}
+.navlinks{gap:30px}
+.navlinks a{color:#66717d;font-size:12px;font-weight:600}
+.navlinks a:hover,.navlinks a.active{color:var(--primary)}
+.btn{border-radius:7px;box-shadow:none!important;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.btn:hover{transform:none}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:#264a68}
+.btn-light{background:#edf1f4;color:#315b7d}
+.btn-outline{border-color:#d9dfe4;background:#fff}
+.hero{
+  padding:78px 0 66px;
+  background:#eef1f3;
+  position:relative;
+}
+.hero:before{display:none}
+.hero-grid{gap:74px}
+.eyebrow{background:#e2e9ee;color:#315b7d;border-radius:4px;padding:7px 10px;font-size:11px;font-weight:700}
+.eyebrow i{background:#b18a62}
+.hero h1{font-size:clamp(38px,4.6vw,57px);line-height:1.42;letter-spacing:-1.6px;font-weight:800;margin:20px 0 15px}
+.hero h1 span{color:#315b7d}
+.hero p{color:#64717e;font-size:14px;line-height:2.15}
+.hero-visual{min-height:410px}
+.blob{width:310px;height:310px;background:#dfe5e9;border-radius:50%;opacity:.85}
+.resume-mock{
+  width:310px;height:395px;border-radius:3px;
+  box-shadow:0 16px 42px rgba(32,45,58,.13);
+  transform:none;padding:26px;
+}
+.mock-avatar{border-radius:50%;background:#dce5eb}
+.mock-label{color:#315b7d}
+.mock-pill{background:#e8edf1;border-radius:3px}
+.float-card{border:1px solid #e2e6e9;border-radius:7px;box-shadow:0 8px 22px rgba(32,45,58,.08);font-size:10px}
+.float-icon{background:#edf1f4;color:#315b7d;border-radius:5px}
+.float-a{top:42px;right:0}
+.float-b{bottom:38px;left:0}
+.section{padding:70px 0}
+.section:nth-of-type(even){background:#fff}
+.section-head{margin-bottom:34px}
+.section-head .eyebrow{margin-bottom:12px}
+.section-head h2{font-size:29px;letter-spacing:-.7px;font-weight:800}
+.section-head p{color:#73808c;font-size:12px}
+.feature-grid{gap:16px}
+.feature{
+  background:#fff;border:1px solid #e3e7ea;border-radius:9px;
+  padding:24px;box-shadow:none;transition:border-color .2s,transform .2s;
+}
+.feature:hover{transform:translateY(-2px);border-color:#c5d1da;box-shadow:none}
+.feature-icon,.feature:nth-child(2) .feature-icon,.feature:nth-child(3) .feature-icon{
+  width:42px;height:42px;border-radius:7px;background:#edf1f4;color:#315b7d;font-size:19px;
+}
+.feature h3{font-size:14px;font-weight:800}
+.feature p{font-size:11px;color:#74808b;line-height:2.05}
+.template-grid{gap:18px}
+.template-card{border:1px solid #e1e5e9;border-radius:9px;background:#fff;box-shadow:none}
+.template-card:hover{transform:translateY(-2px);border-color:#c5d1da;box-shadow:0 10px 24px rgba(32,45,58,.07)}
+.template-preview{height:230px;background:#f0f2f4!important}
+.template-card:nth-child(2) .template-preview,.template-card:nth-child(3) .template-preview{background:#f0f2f4!important}
+.template-preview .mini-resume{transform:none;box-shadow:0 5px 16px rgba(32,45,58,.10)}
+.template-card:hover .mini-resume{transform:none}
+.template-info{padding:16px 18px}
+.template-info h3{font-size:13px}
+.template-info p{font-size:10px;color:#78838e}
+.tag{background:#edf1f4;color:#315b7d;border-radius:4px}
+.cta-band{
+  background:#263746;border-radius:9px;padding:38px 42px;
+}
+.cta-band:after{display:none}
+.cta-band h2{font-size:23px}
+.cta-band p{color:#c1cbd3}
+.cta-band .btn{background:#fff;color:#263746}
+.page-title{padding:48px 0 25px}
+.page-title h1{font-size:31px;letter-spacing:-.6px}
+.page-title p{color:#74808b}
+.editor,.preview-panel,.content-card{
+  background:#fff;border:1px solid #e1e5e9;border-radius:9px;box-shadow:0 5px 20px rgba(32,45,58,.035)
+}
+.editor{border-top:1px solid #e1e5e9;padding:22px}
+.steps{gap:6px}
+.step{background:#f1f3f5;border-radius:5px;color:#7a8590}
+.step.active{background:#e5edf2;color:#315b7d}
+.field label{color:#53616e}
+.field input,.field textarea,.field select{
+  background:#fbfcfd;border:1px solid #dfe4e8;border-radius:6px;color:#263442
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:#7896ad;box-shadow:0 0 0 3px rgba(49,91,125,.09)}
+.repeat-item{border-color:#e1e5e9;border-radius:7px}
+.remove-item{border-radius:5px}
+.add-btn{background:#edf2f5;color:#315b7d;border:1px dashed #b9c8d2;border-radius:6px}
+.preview-head{background:#fff}
+.preview-actions button{border-radius:5px}
+.paper-wrap{background:#eef1f3}
+.content-card{padding:23px}
+.content-card p,.content-card li{color:#6e7a86}
+.faq-item{border-color:#e6e9ec}
+.faq-q{font-size:12px}
+.footer{background:#202d3a;padding:42px 0 20px;margin-top:35px}
+.footer p,.footer a{color:#b5c0c9}
+.copyright{border-color:#ffffff20;color:#94a1ac}
+.toast{background:#263746;border-radius:7px}
+@media(max-width:850px){
+  .hero{padding-top:55px}
+  .hero-grid{gap:25px}
+  .hero-visual{min-height:370px}
+}
+@media(max-width:560px){
+  .hero{padding:48px 0 42px}
+  .hero h1{font-size:36px;letter-spacing:-1px}
+  .hero-visual{min-height:330px}
+  .resume-mock{transform:scale(.88)}
+  .section{padding:52px 0}
+  .section-head h2{font-size:24px}
+  .cta-band{padding:26px 22px}
+}
+/* Keep resume preview surfaces crisp and neutral */
+.resume-paper{box-shadow:0 4px 16px rgba(32,45,58,.10)}
+
 </style>
 
 <style id="premium-resume-layouts">
